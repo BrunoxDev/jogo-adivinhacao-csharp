@@ -3,7 +3,7 @@
 ![Capa do projeto](capa.svg)
 
 
-> Projeto de portfólio de **Bruno Henrique da Silva Magalhães (BrunoxDev)** — criado em 25/12/2026.
+> Projeto que desenvolvi para o meu portfólio — sou o **Bruno Henrique da Silva Magalhães (BrunoxDev)**.
 > Skill: **C#** · Nível: **básico**
 
 ## O que é
@@ -18,6 +18,10 @@ Usa Random para sortear, loop while para as tentativas e int.TryParse para valid
 
 Requer .NET SDK: `dotnet new console -o jogo && copie Program.cs para dentro && dotnet run` (ou abra no Visual Studio).
 
-## O que demonstra
+## Habilidades desenvolvidas
 
-Entrada/saída no console, loops, condicionais e validação de entrada em C#.
+Neste projeto, desenvolvi e pratiquei:
+
+- Lógica de jogo e laços em C#
+- Entrada do usuário pelo console
+- Geração de números aleatórios
